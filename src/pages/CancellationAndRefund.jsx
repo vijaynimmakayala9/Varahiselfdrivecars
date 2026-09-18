@@ -38,7 +38,7 @@ const CancellationAndRefundPolicy = () => {
             <a href="mailto:automotives23@gmail.com" className="text-primary text-decoration-underline">
               automotives23@gmail.com
             </a>{" "}
-            or call +91 6303092897. Please provide your booking reference number and reason for cancellation.
+            or call +91 8897940447. Please provide your booking reference number and reason for cancellation.
           </p>
 
           <h2 className="fw-semibold text-primary mt-4">4. Force Majeure</h2>
@@ -51,7 +51,7 @@ const CancellationAndRefundPolicy = () => {
             For any questions or concerns regarding this policy, please contact us:
           </p>
           <p>Email: <a href="mailto:automotives23@gmail.com" className="text-primary text-decoration-underline">automotives23@gmail.com</a></p>
-          <p>Phone: +91 6303092897</p>
+          <p>Phone: +91 8897940447</p>
         </div>
       </div>
     </div>
